@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SongTriad — Make It, Sing It, Mix It</title>
+<meta name="description" content="SongTriad is one app for the whole life of a song: make your own beats and record on them, sing along to your favorite songs, and mix songs together. Make It, Sing It, Mix It — For Artist.">
+<style>
+  :root { color-scheme: dark; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0a0a0b; color: #f5f5f7;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+    padding: 64px 24px 40px;
+  }
+  main { width: 100%; max-width: 880px; text-align: center; }
+  .wordmark { font-size: clamp(48px, 9vw, 84px); font-weight: 700; letter-spacing: -0.02em; }
+  .tagline { margin-top: 14px; font-size: clamp(19px, 3.4vw, 26px); font-weight: 600; color: #e8e8ed; }
+  .sub { margin: 18px auto 0; max-width: 560px; font-size: 17px; line-height: 1.55; color: #a1a1a6; }
+  .cards { margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; text-align: left; }
+  .card {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px; padding: 24px 22px; backdrop-filter: blur(12px);
+  }
+  .card h2 { font-size: 21px; font-weight: 700; margin-bottom: 6px; }
+  .card .kind { font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #a1a1a6; margin-bottom: 12px; }
+  .card p { font-size: 15px; line-height: 1.55; color: #d6d6da; }
+  .status {
+    margin: 56px auto 0; max-width: 560px; font-size: 15px; line-height: 1.55; color: #a1a1a6;
+    border-top: 1px solid rgba(255,255,255,0.12); padding-top: 28px;
+  }
+  .status strong { color: #f5f5f7; }
+  footer { margin-top: auto; padding-top: 48px; font-size: 13px; color: #6e6e73; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <div class="wordmark">SongTriad</div>
+  <div class="tagline">Make It, Sing It, Mix It — For Artist</div>
+  <p class="sub">One app for the whole life of a song. Three parts, one chord: build it, sing it, blend it.</p>
+
+  <div class="cards">
+    <section class="card">
+      <h2>Make It</h2>
+      <div class="kind">The Studio</div>
+      <p>Make your own beats and record on them with your own lyrics. Write your lyrics in the app — and when you record, your words are transcribed from the recording itself.</p>
+    </section>
+    <section class="card">
+      <h2>Sing It</h2>
+      <div class="kind">The Sing-Along</div>
+      <p>Sing along to your favorite songs through Apple Music, with echo and vocal effects to help you get your voice where you want it to be.</p>
+    </section>
+    <section class="card">
+      <h2>Mix It</h2>
+      <div class="kind">The Mixer</div>
+      <p>Mix your favorite songs together — blend, crossfade, and put your own spin on the music you love.</p>
+    </section>
+  </div>
+
+  <p class="status"><strong>In development.</strong> SongTriad is being built now — coming first to iPhone, with this website growing into the web edition. Check back soon.</p>
+</main>
+<footer>© 2026 RB2I LLC · songtriad.com</footer>
+</body>
+</html>
